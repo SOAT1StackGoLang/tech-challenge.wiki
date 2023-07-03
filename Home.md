@@ -23,3 +23,5 @@ Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 
 ## Contextos Delimitados
+[images/ContextoDelimitado.png]
+
