@@ -23,7 +23,7 @@ Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 
 ## Contextos Delimitados
-![[images/ContextoDelimitado.png]]
+![[images/ContextoDelimitado2.png]]
 
 ## Story Telling
 [[images/Storytellingv3Main.png]]
