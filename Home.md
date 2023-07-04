@@ -30,3 +30,5 @@ Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 ![[images/Storytellingv3RealizacaoPedido.png]]
 ![[images/Storytellingv3EntregaPedido.png]]
 
+## Estrutura do Banco de Dados
+![[images/EstruturaBD.png]]
