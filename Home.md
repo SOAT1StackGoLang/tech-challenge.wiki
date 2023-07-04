@@ -23,12 +23,12 @@ Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 
 ## Contextos Delimitados
-![[images/ContextoDelimitado2.png]]
+![[images/ContextoDelimitado.png]]
 
 ## Story Telling
-![[images/Storytellingv3Main.png]]
-![[images/Storytellingv3RealizacaoPedido.png]]
-![[images/Storytellingv3EntregaPedido.png]]
+[[images/Storytellingv3Main.png]]
+[[images/Storytellingv3RealizacaoPedido.png]]
+[[images/Storytellingv3EntregaPedido.png]]
 
 ## Estrutura do Banco de Dados
-![[images/EstruturaBD.png]]
+[[images/EstruturaBD.png]]
