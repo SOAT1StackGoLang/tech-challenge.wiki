@@ -27,8 +27,6 @@ Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 ## Story Telling
 ![[images/Storytellingv3Main.png]]
-
 ![[images/Storytellingv3RealizacaoPedido.png]]
-
 ![[images/Storytellingv3EntregaPedido.png]]
 
