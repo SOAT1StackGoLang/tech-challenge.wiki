@@ -2,7 +2,7 @@
 Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 
-## Linguagem Ubíqua
+## Dicionário da Linguagem Ubíqua
 
 ### Atores:
 * **cliente**: Clientes da lanchonete que podem realizar pedidos através do sistema
