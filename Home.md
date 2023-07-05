@@ -1,4 +1,7 @@
 # Tech-challenge Wiki
+
+***
+
 ### Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 ### Participantes
@@ -9,14 +12,13 @@
 * Ana Lúcia de Faria (rm349133)
 
 ### Conteúdo
-[1. Dicionário da Linguagem Ubíqua](#1-dicionário-da-linguagem-ubíqua) 
-
-[2. Contextos Delimitados](#2-contextos-delimitados)
-
-[3. Story Telling](#3-story-telling)
-
-[4. Estrutura do Banco de Dados](#4-Estrutura-do-Banco-de-Dados)
-
+[1. Dicionário da Linguagem Ubíqua](#1-dicionário-da-linguagem-ubíqua)   
+[2. Contextos Delimitados](#2-contextos-delimitados)  
+[3. Story Telling](#3-story-telling)  
+[4. Estrutura do Banco de Dados](#4-Estrutura-do-Banco-de-Dados)  
+  
+***
+ 
 
 ## 1. Dicionário da Linguagem Ubíqua
 
