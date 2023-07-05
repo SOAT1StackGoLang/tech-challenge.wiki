@@ -1,8 +1,24 @@
 # Tech-challenge Wiki
-Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
+### Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
+
+### Participantes
+* André Luiz Freitas da Silva (rm348506)
+* George Baronheid (rm349086)
+* Lucas Arruda (rm348533)
+* Murillo de Morais (rm348688)
+* Ana Lúcia de Faria (rm349133)
+
+### Conteúdo
+[1. Dicionário da Linguagem Ubíqua](#1-dicionário-da-linguagem-ubíqua) 
+
+[2. Contextos Delimitados](#2-contextos-delimitados)
+
+[3. Story Telling](#3-story-telling)
+
+[4. Estrutura do Banco de Dados](#4-Estrutura-do-Banco-de-Dados)
 
 
-## Dicionário da Linguagem Ubíqua
+## 1. Dicionário da Linguagem Ubíqua
 
 ### Atores:
 * **cliente**: Clientes da lanchonete que podem realizar pedidos através do sistema
@@ -22,13 +38,13 @@ Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
    * finalizado: pedido foi entregue ao cliente
 
 
-## Contextos Delimitados
+## 2. Contextos Delimitados
 ![[images/ContextoDelimitado2.png]]
 
-## Story Telling
+## 3. Story Telling
 [[images/Storytellingv3Main.png]]
 [[images/Storytellingv3RealizacaoPedido.png]]
 [[images/Storytellingv3EntregaPedido.png]]
 
-## Estrutura do Banco de Dados
+## 4. Estrutura do Banco de Dados
 [[images/EstruturaBD.png]]
