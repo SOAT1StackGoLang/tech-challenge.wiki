@@ -4,7 +4,7 @@
 
 ### Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
-### Participantes
+### Grupo
 * André Luiz Freitas da Silva (rm348506)
 * George Baronheid (rm349086)
 * Lucas Arruda (rm348533)
