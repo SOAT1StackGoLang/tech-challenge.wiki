@@ -1,7 +1,5 @@
 # Checklist
 
-Certainly! Here's the checklist with the specified items:
-
 - [X] Documentação do sistema (DDD) utilizando a linguagem ubíqua, dos seguintes fluxos:
   - [X] Realização do pedido e pagamento
   - [X] Preparação e entrega do pedido
