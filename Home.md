@@ -70,5 +70,22 @@ Para executar o serviço localmente, siga os seguintes passos:
 
 Sugere-se a execução dos seguintes testes para validar as funcionalidades da Fase1:
 
+OBS: Em alguns desses testes é necessário fornecer o _UserID_ de um administrador com permissão de realizar a operação (ex: cadastro ou remoção de um produto).  Já há um usuário pre-cadastrasdo no sitema com o UUID `"123e4567-e89b-12d3-a456-426614174000"`, o qual pode ser usado nesses casos.
 
-      
+| **Endpoint**                            | **Descrição**                                                                           |
+|:------------------------------------|:------------------------------------------------------------------------------------|
+| 1. `POST \v1\users` | **Cadastre um novo cliente.**  <br /> - O CPF, e-mail e nome do cliente devem ser fornecidos no body do request. |
+| 2. `GET \v1\users\{document}` | **Obtenha a identificação do cliente via CPF.** <br /> - Deve ser fornecido o mesmo CPF usado no cadastro |
+| 3. `POST \v1\categories` | **Cadastre a categoria 'lanches'.** <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Guarde o ID da categoria 'lanches' criada. |
+| 4. `POST \v1\categories` | **Cadastre a categoria 'bebidas'.**  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Guarde o ID da categoria 'bebidas' criada. |
+| 5. `POST \v1\categories` | **Cadastre a categoria 'sobremesas'.**  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Guarde o ID da categoria 'sobremesas' criada. |
+| 6. `POST \v1\products` | **Cadastre um produto na categoria 'lanches'.**  <br /> - Forneça como _category-id_ o ID da categoria 'lanches' salvo no passo 3  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Guarde o ID do produto cadastrado. |
+|  | Repita o passo 6 quantas vezes quiser para ter mais de um produto na categoria 'lanches' |
+| 7. `POST \v1\products` | **Cadastre um produto na categoria 'bebidas'.**  <br /> - Forneça como _category-id_ o ID da categoria 'bebidas' salvo no passo 4  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Guarde o ID do produto cadastrado. |
+|  | Repita o passo 7 quantas vezes quiser para ter mais de um produto na categoria 'bebidas' |
+| 8. `POST \v1\products` | **Cadastre um produto na categoria 'sobremesas'.**  <br /> - Forneça como _category-id_ o ID da categoria 'sobremesas' salvo no passo 5  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Guarde o ID do produto cadastrado. |
+|  | Repita o passo 8 quantas vezes quiser para ter mais de um produto na categoria 'sobremesas' |
+| 9. `GET \v1\products?category-id=<id>&limit=10&offset=0` | Liste todos os produtos de uma determinada categoria. <br /> - Forneça como _category-id_ o ID de uma das categorias criadas anteriormente !
+| 10. `PUT \v1\products` | **Altere um produto previamente cadastrado.**  <br /> - Forneça como id o ID de um produto previamente cadastrado  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Inclua no body o campo cujo conteúdo deseja-se alterar.  Não é necessário fornecer todos os campos |
+| 11. `GET \v1\products\{id} | Obtém dados do produto para verificar alteração realizada. <br /> - Forneça como _id_ o ID do produto modificado no passo anterior |
+| 12. `DELETE \v1\products` | **Remova um produto previamente cadastrado.**  <br /> - Forneça como id o ID de um produto previamente cadastrado  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Inclua no body o campo cujo conteúdo deseja-se alterar.  Não é necessário fornecer todos os campos |
