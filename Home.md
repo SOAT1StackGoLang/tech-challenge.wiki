@@ -5,17 +5,19 @@
 ### Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
 
 ### Grupo
-* André Luiz Freitas da Silva (rm348506)
-* George Baronheid (rm349086)
-* Lucas Arruda (rm348533)
-* Murillo de Morais (rm348688)
-* Ana Lúcia de Faria (rm349133)
+* André Luiz Freitas da Silva (RM348506)
+* George Baronheid (RM349086)
+* Lucas Arruda (RM348533)
+* Murillo de Morais (RM348688)
+* Ana Lúcia de Faria (RM349133)
 
 ### Conteúdo
 [1. Dicionário da Linguagem Ubíqua](#1-dicionário-da-linguagem-ubíqua)   
 [2. Contextos Delimitados](#2-contextos-delimitados)  
 [3. Story Telling](#3-story-telling)  
 [4. Estrutura do Banco de Dados](#4-Estrutura-do-Banco-de-Dados)  
+[5. Fazendo Deploy e Testando o Serviço](#5-Fazendo-Deploy-e-testando-o-Serviço)  
+  
   
 ***
  
@@ -50,3 +52,23 @@
 
 ## 4. Estrutura do Banco de Dados
 [[images/EstruturaBD.png]]
+
+## 5. Fazendo Deploy e Testando o Serviço
+
+Para executar o serviço localmente, siga os seguintes passos:
+
+1. Faça uma cópia do repositório para a sua máquina local.  
+
+2. Certifique-se que haja docker instalado na sua máquina.  
+
+3. Execute o script code/run.sh para inicializar a base de dados, usando o parâmetro start-all, conforme abaixo:  
+       `code/run.sh start-all`  
+
+4. Realize testes através da seguinte URL: [http://localhost:8000/apidocs](http://localhost:8000/apidocs). 
+
+### Verificando Funcionalidades da Fase1
+
+Sugere-se a execução dos seguintes testes para validar as funcionalidades da Fase1:
+
+
+      
