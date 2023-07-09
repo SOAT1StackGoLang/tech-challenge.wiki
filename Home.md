@@ -1,4 +1,4 @@
-# Tech-challenge Wiki
+# Tech-challenge Wiki - Fase 1
 
 ***
 
@@ -16,7 +16,8 @@
 [2. Contextos Delimitados](#2-contextos-delimitados)  
 [3. Story Telling](#3-story-telling)  
 [4. Estrutura do Banco de Dados](#4-Estrutura-do-Banco-de-Dados)  
-[5. Fazendo Deploy e Testando o Serviço](#5-Fazendo-Deploy-e-testando-o-Serviço)  
+[5. Fazendo Deploy do Serviço](#5-Fazendo-Deploy-do-Serviço)  
+[6. Verificando Funcionalidades da Fase1](#6-Verificando-Funcionalidades-da-Fase1)
   
   
 ***
@@ -53,7 +54,7 @@
 ## 4. Estrutura do Banco de Dados
 [[images/EstruturaBD.png]]
 
-## 5. Fazendo Deploy e Testando o Serviço
+## 5. Fazendo Deploy do Serviço
 
 Para executar o serviço localmente, siga os seguintes passos:
 
@@ -66,7 +67,7 @@ Para executar o serviço localmente, siga os seguintes passos:
 
 4. Realize testes através da seguinte URL: [http://localhost:8000/apidocs](http://localhost:8000/apidocs). 
 
-### Verificando Funcionalidades da Fase1
+## 6. Verificando Funcionalidades da Fase1
 
 Sugere-se a execução dos seguintes testes para validar as funcionalidades da Fase1:
 
@@ -90,4 +91,4 @@ OBS: Em alguns desses testes é necessário fornecer o _UserID_ de um administra
 | 11. `GET \v1\products\{id}` | Obtém dados do produto para verificar alteração realizada. <br /><br /> - Forneça como _id_ o ID do produto modificado no passo anterior |
 | 12. `DELETE \v1\products` | **Remova um produto previamente cadastrado.**  <br /><br /> - Forneça como id o ID de um produto previamente cadastrado  <br /> - Forneça o _user id_ do admin pré-cadastrado: `"123e4567-e89b-12d3-a456-426614174000"`. <br /> - Inclua no body o campo cujo conteúdo deseja-se alterar.  Não é necessário fornecer todos os campos |
 | 13. `POST \v1\orders` | **Cadastre um novo pedido'.**  <br /><br /> - O body desse request deve conter o _user-id_ do cliente (cadastrado no passo 1) e o _id_ de um ou mais produtos (cadastrados nos passos 9 a 11), conforme exemplo abaixo: <br /> <br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{ <br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"products_ids": ["<_id-product1_>", "<_id-product2_>", "<_id-product3_>"], <br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"user_id": "<_id-cliente_>" <br /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;} <br /> <br /> - Guarde o ID do produto cadastrado. |
-| 13. `POST \v1\orders\all` | **Lista todos os pedidos na fila'.**  |
+| 14. `POST \v1\orders\all` | **Lista todos os pedidos na fila'.**  <br /><br /> - O body desse request deve conter o _user-id_ do cliente cujos pedidos deseja-se listar (cadastrado no passo 1)  |
