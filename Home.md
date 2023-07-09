@@ -41,16 +41,23 @@
    * pronto: pedido está pronto e está com o atendente para ser entregue ao cliente
    * finalizado: pedido foi entregue ao cliente
 
+<br /><br />
 
 ## 2. Contextos Delimitados
 ![[images/ContextoDelimitado2.png]]
+
+<br /><br />
 
 ## 3. Story Telling
 [[images/Storytellingv3Main.png]]
 [[images/Storytellingv3RealizacaoPedido.png]]
 [[images/Storytellingv3EntregaPedido.png]]
 
+<br /><br />
+
 ## 4. Fazendo Deploy do Serviço
+
+O código da Fase1 é encontrado nesse [link](https://github.com/SOAT1StackGoLang/tech-challenge/tree/fase1/code).
 
 Para executar o serviço localmente, siga os seguintes passos:
 
@@ -62,6 +69,8 @@ Para executar o serviço localmente, siga os seguintes passos:
        `code/run.sh start-all`  
 
 4. Realize testes através da seguinte URL: [http://localhost:8000/apidocs](http://localhost:8000/apidocs). 
+
+<br /><br />
 
 ## 5. Verificando Funcionalidades da Fase1
 
