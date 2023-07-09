@@ -15,9 +15,8 @@
 [1. Dicionário da Linguagem Ubíqua](#1-dicionário-da-linguagem-ubíqua)   
 [2. Contextos Delimitados](#2-contextos-delimitados)  
 [3. Story Telling](#3-story-telling)  
-[4. Estrutura do Banco de Dados](#4-Estrutura-do-Banco-de-Dados)  
-[5. Fazendo Deploy do Serviço](#5-Fazendo-Deploy-do-Serviço)  
-[6. Verificando Funcionalidades da Fase1](#6-Verificando-Funcionalidades-da-Fase1)
+[4. Fazendo Deploy do Serviço](#4-Fazendo-Deploy-do-Serviço)  
+[5. Verificando Funcionalidades da Fase1](#5-Verificando-Funcionalidades-da-Fase1)
   
   
 ***
@@ -51,10 +50,7 @@
 [[images/Storytellingv3RealizacaoPedido.png]]
 [[images/Storytellingv3EntregaPedido.png]]
 
-## 4. Estrutura do Banco de Dados
-[[images/EstruturaBD.png]]
-
-## 5. Fazendo Deploy do Serviço
+## 4. Fazendo Deploy do Serviço
 
 Para executar o serviço localmente, siga os seguintes passos:
 
@@ -67,7 +63,7 @@ Para executar o serviço localmente, siga os seguintes passos:
 
 4. Realize testes através da seguinte URL: [http://localhost:8000/apidocs](http://localhost:8000/apidocs). 
 
-## 6. Verificando Funcionalidades da Fase1
+## 5. Verificando Funcionalidades da Fase1
 
 Sugere-se a execução dos seguintes testes para validar as funcionalidades da Fase1:
 
