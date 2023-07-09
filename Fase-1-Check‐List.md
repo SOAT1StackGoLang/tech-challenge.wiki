@@ -6,16 +6,16 @@
 
 - [X] Uma aplicação para todo o sistema de backend (monolito) que deverá ser desenvolvido seguindo os padrões apresentados nas aulas:
   - [X] Utilizando arquitetura hexagonal
-  - [ ] APIs:
+  - [X] APIs:
     - [X] Cadastro do Cliente
       - [X] Identificação do Cliente via CPF
     - [X] Criar, editar e remover produtos
     - [X] Buscar produtos por categoria
-    - [ ] Fake checkout, apenas enviar os produtos escolhidos para a fila
-    - [ ] Listar os pedidos
+    - [X] Fake checkout, apenas enviar os produtos escolhidos para a fila
+    - [X] Listar os pedidos
   - [X] Aplicação deverá ser escalável para atender grandes volumes nos horários de pico
   - [X] Banco de dados a sua escolha
-    - [ ] Inicialmente deveremos trabalhar e organizar a fila dos pedidos apenas em banco de dados
+    - [X] Inicialmente deveremos trabalhar e organizar a fila dos pedidos apenas em banco de dados
 
 - [X] A aplicação deve ser entregue com um Dockerfile configurado para executá-la corretamente. Para validação da POC, temos a seguinte limitação de infraestrutura:
   - [X] 1 instância para banco de dados
