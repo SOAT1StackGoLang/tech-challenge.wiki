@@ -57,7 +57,9 @@
 
 ## 4. Fazendo Deploy do Serviço
 
-O código da Fase1 é encontrado nesse [link](https://github.com/SOAT1StackGoLang/tech-challenge/tree/fase1/code).
+O código da Fase1 é encontrado na TAG 0.1.0:
+ - [Code](https://github.com/SOAT1StackGoLang/tech-challenge/tree/0.1.0/code)
+ - [Release](https://github.com/SOAT1StackGoLang/tech-challenge/releases/tag/0.1.0)
 
 Para executar o serviço localmente, siga os seguintes passos:
 
