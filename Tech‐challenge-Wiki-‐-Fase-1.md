@@ -2,15 +2,6 @@
 
 ***
 
-### Projeto do curso de Sofware Architecture, turma 1SOAT, FIAP
-
-### Grupo
-* André Luiz Freitas da Silva (RM348506)
-* George Baronheid (RM349086)
-* Lucas Arruda (RM348533)
-* Murillo de Morais (RM348688)
-* Ana Lúcia de Faria (RM349133)
-
 ### Conteúdo
 [1. Dicionário da Linguagem Ubíqua](#1-dicionário-da-linguagem-ubíqua)   
 [2. Contextos Delimitados](#2-contextos-delimitados)  
