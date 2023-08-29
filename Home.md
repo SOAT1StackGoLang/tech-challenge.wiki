@@ -11,8 +11,8 @@
 * Ana Lúcia de Faria (RM349133)
 
 ### Conteúdo
-# [[Tech-challenge Wiki - Fase 1]]  
-# [[Tech-challenge Wiki - Fase 2]] 
+#### [[Tech‐challenge Wiki ‐ Fase 1]]  
+#### [[Tech‐challenge Wiki ‐ Fase 2]] 
 
  
 ***
