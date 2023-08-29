@@ -1,5 +1,3 @@
-# Tech-challenge Wiki - Fase 1
-
 ***
 
 ### Conteúdo
