@@ -2,15 +2,24 @@
 ***
 
 ### Conteúdo
-[1. Arquivos de Configuração do Kubernetes](#1-Arquivos-de-Configuração-do-Kubernetes)   
-[2. Fazendo Deploy do Serviço](#2-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)  
-[3. Verificando Funcionalidades da Fase2](#3-Verificando-Funcionalidades-da-Fase2)
+[1. Acesso ao Código da Fase2](#1-Acesso-ao-Código-da-Fase2)
+[2. Arquivos de Configuração do Kubernetes](#2-Arquivos-de-Configuração-do-Kubernetes)   
+[3. Fazendo Deploy do Serviço](#3-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)  
+[4. Verificando Funcionalidades da Fase2](#4-Verificando-Funcionalidades-da-Fase2)
   
   
 ***
  
 
-## 1. Arquivos de Configuração do Kubernetes
+## 1. Acesso ao Código da Fase2
+
+O código da Fase2 é encontrado na TAG 0.2.0:
+ - [Code](https://github.com/SOAT1StackGoLang/tech-challenge/tree/0.2.0/code)
+ - [Release](https://github.com/SOAT1StackGoLang/tech-challenge/releases/tag/0.2.0)
+
+<br /><br />
+
+## 2. Arquivos de Configuração do Kubernetes
 
 Foram disponibilizados os seguintes arquivos de configuração do Kubernetes, os quais são encontrados [nesse link](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes) do git hub do projeto:
 
@@ -31,7 +40,7 @@ Foram disponibilizados os seguintes arquivos de configuração do Kubernetes, os
 <br /><br />
 
 
-## 2. Fazendo Deploy do Serviço Localmente para Testes
+## 3. Fazendo Deploy do Serviço Localmente para Testes
 
 O código da Fase1 é encontrado na TAG 0.1.0:
  - [Code](https://github.com/SOAT1StackGoLang/tech-challenge/tree/0.1.0/code)
@@ -50,7 +59,7 @@ Para executar o serviço localmente, siga os seguintes passos:
 
 <br /><br />
 
-## 3. Verificando Funcionalidades da Fase2
+## 4. Verificando Funcionalidades da Fase2
 
 Sugere-se a execução dos seguintes testes para validar as funcionalidades da Fase1:
 
