@@ -75,6 +75,10 @@ A documentação dos endpointts de API desenovolvidos no projeto pode ser encont
 
 Para facilitar o entendimento, a tabela abaixo mapeia as funcionalidades solicitadas na Fase 2 com os endpoints de API disponobilizados
 
-| **Funcionalidade**                            | **API Enpoint**                                                                           |
+| **API Endpoint**                            | **Funcionalidade**                                                                           |
 |:------------------------------------|:------------------------------------------------------------------------------------|
-| 1. `POST \v1\users` |  |
+| `POST \v1\orders\checkout` | Checkout do pedido.  Retorna a identificação do pedido (UUID) e uma identificação para realização do pagamento |
+| `POST \v1\ | Consulta status do pagamento do pedido.  O Retorno informa se o pagamento foi aprovado ou não. |
+| `POST \v1\webhook\payment-notification` | Webhook para receber confirmação de pagamento aprovado ou pagamento recusado | 
+| `POST \v1\orders\all` | Fornece a lista do pedidos com suas descrições. |
+| `POST \v1\orders\status-update` | Atualiza o status do pedido.  | 
