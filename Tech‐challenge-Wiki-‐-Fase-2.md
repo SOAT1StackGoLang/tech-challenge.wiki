@@ -4,8 +4,9 @@
 ### Conteúdo
 [1. Acesso ao Código da Fase2](#1-Acesso-ao-Código-da-Fase2)   
 [2. Arquivos de Configuração do Kubernetes](#2-Arquivos-de-Configuração-do-Kubernetes)   
-[3. Fazendo Deploy do Serviço](#3-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)  
-[4. Verificando Funcionalidades da Fase2](#4-Verificando-Funcionalidades-da-Fase2)
+[3. Fazendo Deploy do Serviço](#3-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)   
+[4. Testando Funcionalidades da Fase2](#4-Testando-Funcionalidades-da-Fase2)      
+[5. Verificando Funcionalidades da Fase2](#5-Verificando-Funcionalidades-da-Fase2)
   
   
 ***
@@ -48,19 +49,27 @@ Para efeito de validação, enquanto um cluster Kubernetes na nuvem não é disp
 2. Certifique-se que haja Docker e  Docker COmpose instalado na sua máquina.  
 
 3. Execute o script code/run.sh para inicializar a base de dados, usando o parâmetro start-all, conforme abaixo:  
-       `cd code`    
-       `./run.sh start-all`  
+    &nbsp; &nbsp; &nbsp;   `cd code`    
+    &nbsp; &nbsp; &nbsp;   `./run.sh start-all`  
 
 4. Acesse o swagger do projeto para verificar a documentaçao das APIs disponibilizadas: [http://localhost:8000/apidocs](http://localhost:8000/apidocs). 
-
-5. Há um script preparado para executar testes automatizados das funcionalidades da Fase 2 em code/autotest.sh.  Execute os testes automatizados para validar a Fase2:   
-       `cd code`    
-       `./autotest.sh`  
 
 
 <br /><br />
 
-## 4. Funcionalidades da Fase2
+
+## 4. Testando Funcionalidades da Fase2
+
+Há um script preparado para executar testes automatizados das funcionalidades da Fase 2 em `code/autotest.sh`.  
+
+No caso de ter feito a instalação da aplicação localmente usando o procedimento da seção anterior, execute os testes automatizados para validar a Fase2 executando os comandos abaixo:     
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `cd code`    
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `./autotest.sh`  
+
+
+<br /><br />
+
+## 5. Funcionalidades da Fase2
 
 A documentação dos endpointts de API desenovolvidos no projeto pode ser encontrada na seguinte URL: http://<Endereço IP da aplicação>:8000/apidocs/ 
 
