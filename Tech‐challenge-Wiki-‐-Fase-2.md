@@ -25,12 +25,12 @@ O código da Fase2 é encontrado na TAG 0.2.0:
 
 Foram disponibilizados os seguintes arquivos de configuração do Kubernetes, os quais são encontrados [nesse link](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes) do git hub do projeto:
 
-| Arquivo YAML  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  |   |
+| Arquivo YAML  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  |   |
 |:---------------------------------------------------------|:------------------------------------------------------------------------------------|
 |  [00-kubedb-postgres.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/00-kubedb-postgres.yaml) | Criaçao do Postgres, que é a instância de banco de dados utilizada nesse projeto.| 
 |  [00-namespace.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/00-namespace.yaml) | Criação do namespace **tech-challenge-testing** onde o projeto será executado. | 
 |  [01-secrets.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/01-secrets.yaml) | Criação dos secrets que serão utilizados na configuração do Postgres. |
-|  [02-deployment.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/02-deployment.yaml) | Deployment do pod **tech-challenge**, que é a instância para executar a aplicaçao. utilizando a imagem disponível em [um package nesse git hub[(https://github.com/SOAT1StackGoLang/tech-challenge/pkgs/container/tech-challenge).  <br /><br /> Também é executado um container de inicialização, responsável por inicializar o projeto. |
+|  [02-deployment.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/02-deployment.yaml) | Deployment do pod **tech-challenge**, que é a instância para executar a aplicaçao. utilizando a imagem disponível em um [package](https://github.com/SOAT1StackGoLang/tech-challenge/pkgs/container/tech-challenge) nesse git hub.  <br /><br /> Também é executado um container de inicialização, responsável por inicializar o projeto. |
 |  [03-service.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/03-service.yaml) | Criação do serviço para acesso à aplicação na porta 8000. |
 |  [04-ingress-https.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/04-ingress-https.yaml) | Criação do endpoint HTTPS para acesso à aplicação. |
 
