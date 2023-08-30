@@ -12,7 +12,7 @@
 
 ## 1. Arquivos de Configuração do Kubernetes
 
-xxx
+Os arquivos de cpnfiguração do Kubernetes podem ser encontrados no seguintes diretório do git hub do projeto:
 
 <br /><br />
 
