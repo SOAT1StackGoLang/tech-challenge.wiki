@@ -12,7 +12,17 @@
 
 ## 1. Arquivos de Configuração do Kubernetes
 
-Os arquivos de cpnfiguração do Kubernetes podem ser encontrados no seguintes diretório do git hub do projeto:
+Foram disponibilizados os seguintes arquivos de configuração do Kubernetes, os quais são encontrados [nesse link](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes) do git hub do projeto:
+
+ - [00-kubedb-postgres.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/00-kubedb-postgres.yaml)
+ - [00-namespace.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/00-namespace.yaml)
+ - [01-secrets.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/01-secrets.yaml)
+ - [02-deployment.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/02-deployment.yaml)
+ - [03-service.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/03-service.yaml)
+ - [04-ingress-https.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/04-ingress-https.yaml)
+ - [05-ingress-http.yaml](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/devsecops/cloud/kubernetes/05-ingress-http.yaml)
+
+
 
 <br /><br />
 
