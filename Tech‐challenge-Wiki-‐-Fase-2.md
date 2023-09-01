@@ -12,11 +12,15 @@
 ***
  
 
-## 1. Acesso ao Código da Fase2
+## 1. Acesso aos Artefatos da Fase2
 
-O código da Fase2 é encontrado na TAG 0.2.0:
- - [Code](https://github.com/SOAT1StackGoLang/tech-challenge/tree/0.2.0/code)
- - [Release](https://github.com/SOAT1StackGoLang/tech-challenge/releases/tag/0.2.0)
+Os artefatos da Fase2 é encontrado na TAG 0.2.0:
+ - Código: [Code](https://github.com/SOAT1StackGoLang/tech-challenge/tree/0.2.0/code)
+ - Release: [Release](https://github.com/SOAT1StackGoLang/tech-challenge/releases/tag/0.2.0)
+ - Validação: [Runbook Fase2](https://github.com/SOAT1StackGoLang/tech-challenge/actions/runs/6045081012/job/16404616648)
+
+OBS: A validação é feita através de uma action do Git Hub que executa o script [code/tests/fase.sh](https://github.com/SOAT1StackGoLang/tech-challenge/blob/develop/code/tests/fase-2.sh).  No item 4 é fornecido o procedimento para excutar esses testes em uma instalação local.  para facilitar a verificação, entretanto, acesse o link da [validação](https://github.com/SOAT1StackGoLang/tech-challenge/actions/runs/6045081012/job/16404616648)
+ 
 
 <br /><br />
 
