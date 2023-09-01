@@ -6,7 +6,7 @@
 [2. Arquivos de Configuração do Kubernetes](#2-Arquivos-de-Configuração-do-Kubernetes)   
 [3. Fazendo Deploy do Serviço Localmente para Testes](#3-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)   
 [4. Testando Funcionalidades da Fase2 Localmente](#4-Testando-Funcionalidades-da-Fase2-Localmente)      
-[5. Verificando Funcionalidades da Fase2](#5-Verificando-Funcionalidades-da-Fase2)
+[5. Funcionalidades da Fase2](#5-Funcionalidades-da-Fase2)
   
   
 ***
