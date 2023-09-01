@@ -19,7 +19,7 @@ Os artefatos da Fase2 é encontrado na TAG 0.2.0:
  - Release: [Release](https://github.com/SOAT1StackGoLang/tech-challenge/releases/tag/0.2.0)
  - Validação: [Runbook Fase2](https://github.com/SOAT1StackGoLang/tech-challenge/actions/runs/6045081012/job/16404616648)
 
-OBS: A validação é feita através de uma action do Git Hub que executa o script [code/tests/fase-2.sh](https://github.com/SOAT1StackGoLang/tech-challenge/blob/develop/code/tests/fase-2.sh).  No item 4 é fornecido o procedimento para excutar esses testes em uma instalação local.  Para facilitar a verificação, entretanto, acesse o link da [validação](https://github.com/SOAT1StackGoLang/tech-challenge/actions/runs/6045081012/job/16404616648) e expanda a linha 'Execute fase2 tests' para verificar os resultados obtidos.
+OBS: A validação é feita através de uma action do Git Hub que executa o script [code/tests/fase-2.sh](https://github.com/SOAT1StackGoLang/tech-challenge/blob/develop/code/tests/fase-2.sh).  No item 4 é fornecido o procedimento para excutar esses testes em uma instalação local.  Para facilitar a verificação, entretanto, acesse o link da [validação](https://github.com/SOAT1StackGoLang/tech-challenge/actions/runs/6045081012/job/16404616648) e expanda a linha `Execute fase 2 tests` para verificar os resultados obtidos.
  
 
 <br /><br />
