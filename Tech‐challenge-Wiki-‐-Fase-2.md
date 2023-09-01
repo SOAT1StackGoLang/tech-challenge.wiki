@@ -2,10 +2,10 @@
 ***
 
 ### Conteúdo
-[1. Acesso ao Código da Fase2](#1-Acesso-ao-Código-da-Fase2)   
+[1. Acesso aos Artefatos da Fase2](#1-Acesso-aos-Artefatos-da-Fase2)   
 [2. Arquivos de Configuração do Kubernetes](#2-Arquivos-de-Configuração-do-Kubernetes)   
-[3. Fazendo Deploy do Serviço](#3-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)   
-[4. Testando Funcionalidades da Fase2](#4-Testando-Funcionalidades-da-Fase2)      
+[3. Fazendo Deploy do Serviço Localmente para Testes](#3-Fazendo-Deploy-do-Serviço-Localmente-para-Testes)   
+[4. Testando Funcionalidades da Fase2 Localmente](#4-Testando-Funcionalidades-da-Fase2-Localmente)      
 [5. Verificando Funcionalidades da Fase2](#5-Verificando-Funcionalidades-da-Fase2)
   
   
@@ -62,14 +62,14 @@ Para efeito de validação, enquanto um cluster Kubernetes na nuvem não é disp
 <br /><br />
 
 
-## 4. Testando Funcionalidades da Fase2
+## 4. Testando Funcionalidades da Fase2 Localmente
 
-Há um script preparado para executar testes automatizados das funcionalidades da Fase 2 em `code/autotest.sh`.  
+O script utilizado para fazer validação automática está disponível no diretório [`code/tests`](https://github.com/SOAT1StackGoLang/tech-challenge/tree/develop/code/tests).  
 
-No caso de ter feito a instalação da aplicação localmente usando o procedimento da seção anterior, execute os testes automatizados para validar a Fase2 executando os comandos abaixo:     
-    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `cd code`    
-    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `./autotest.sh`  
-
+No caso de ter feito a instalação da aplicação localmente usando o procedimento da seção anterior, execute os testes automatizados para validar a Fase2 através dos comandos abaixo:     
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `cd code/tests`    
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `source fase-2.sh`  
+    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;      `run_fase_2`
 
 <br /><br />
 
