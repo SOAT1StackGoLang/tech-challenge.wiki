@@ -14,7 +14,7 @@
 
 ## 1. Acesso aos Artefatos da Fase2
 
-Os artefatos da Fase2 é encontrado na TAG 0.2.0-rc1:
+Os artefatos da Fase2 é encontrado na TAG 0.2.0:
  - Código: [Code](https://github.com/SOAT1StackGoLang/tech-challenge/tree/0.2.0/code)
  - Release: [Release](https://github.com/SOAT1StackGoLang/tech-challenge/releases/tag/0.2.0)
  - Validação: [Runbook Fase2](https://github.com/SOAT1StackGoLang/tech-challenge/actions/runs/6065342515/job/16454745382)
