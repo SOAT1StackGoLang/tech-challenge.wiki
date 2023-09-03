@@ -55,7 +55,7 @@ Para efeito de validação, enquanto um cluster Kubernetes na nuvem não é disp
 
 2. Certifique-se que haja Docker e  Docker COmpose instalado na sua máquina.  
 
-3. Execute o script code/run.sh para inicializar a base de dados, usando o parâmetro start-all, conforme abaixo:  
+3. Execute o script code/run.sh para inicializar a base de dados, usando o parâmetro start-all ou recreate-all, conforme abaixo:  
     &nbsp; &nbsp; &nbsp;   `cd code`    
     &nbsp; &nbsp; &nbsp;   `./run.sh start-all`  
 
